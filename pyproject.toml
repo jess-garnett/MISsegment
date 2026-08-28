@@ -1,0 +1,20 @@
+[project]
+name = "missegment"
+version = "0.1.0"
+description = "A Metallography Image Software for Segmentation."
+readme = "README.md"
+authors = [
+    { name = "Jessica Garnett", email = "jgarnett.dev@protonmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "misalign",
+    "numpy>=2.5.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+misalign = { git = "https://github.com/jess-garnett/MISalign" }
